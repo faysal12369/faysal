@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Resume — Fayçal Gheroufella</title>
+<link rel="stylesheet" href="cv.css">
+</head>
+<body>
+
+<header>
+  <h1>Fayçal Gheroufella</h1>
+  <p class="title">PHP / Flutter developer — ERP and business applications · Finance background</p>
+  <p class="contact">+213 542 99 59 81 <span class="sep">•</span> <a href="mailto:gheroufellafaycal@gmail.com">gheroufellafaycal@gmail.com</a> <span class="sep">•</span> Algiers, Algeria</p>
+  <p class="contact">Portfolio:<a href="https://faysal12369.github.io/faysal/"> faysal12369.github.io/faysal</a> <span class="sep">•</span> <a href="https://github.com/faysal12369">github.com/faysal12369</a> <span class="sep">•</span> <a href="https://linkedin.com/in/faysal-gheroufella-4a7969355">linkedin.com/in/faysal-gheroufella-4a7969355</a></p>
+</header>
+
+<section>
+  <h2>Profile</h2>
+  <p>PHP / Flutter developer with two and a half years of experience and a <b>Master's degree in Audit and Accounting</b>. I build ERPs and business applications end to end: database, API, web, mobile and desktop apps, and integration with field hardware. My finance background lets me turn business rules (public tenders, inventory, treasury, receivables) into reliable features.</p>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <div class="job">
+    <div class="row"><h3>Application Developer — PHP / Flutter</h3><span class="date">May 2024 – present</span></div>
+    <p class="org"><b>SINAL — optical lens distribution, Algeria</b> <span>· Official title: IT maintenance and development technician</span></p>
+  </div>
+  <ul>
+    <li>Shipped <b>15+ business applications</b> to production (web, Android, Windows), from gathering requirements to user support.</li>
+    <li><b>Main contributor</b>, within a team, to the company's two web ERPs: ERP DS (public tenders, purchasing, logistics) and ERP DG (general services).</li>
+    <li>Migrated data from the legacy WinDev / HFSQL software into the new ERPs (import through ODBC).</li>
+    <li>PHP / MySQL backend: REST APIs secured with JWT, roles and permissions, audit log, PDF / Excel exports, email notifications.</li>
+    <li>Hardware integration: Honeywell terminals (scanning SDK), Xprinter thermal printers (TSPL), ZKTeco time clocks.</li>
+    <li>Automation with n8n and Google Gemini: data extraction from invoices received by email, automatic printing of leave requests, ERP alerts.</li>
+    <li>Maintenance of the existing WinDev / HFSQL software, user support and IT equipment.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Key projects at SINAL <small>— private code, demo available in interview</small></h2>
+  <div class="proj">
+    <div class="row"><h3>ERP DS — Public tenders, purchasing and logistics</h3><span class="tags">PHP 8 · MariaDB · Docker · n8n · Tesseract OCR</span></div>
+    <ul>
+      <li>The full tender cycle: bids, lots, contracts, guarantees and deadlines, purchase orders, containers, deliveries and partial payments.</li>
+      <li>145 tables, 18 roles and ~165 permissions with an audit log; Excel import with a dry run; offline contract OCR; scheduled alerts.</li>
+    </ul>
+  </div>
+  <div class="proj">
+    <div class="row"><h3>ERP DG — General services</h3><span class="tags">PHP · MySQL · n8n · ODBC</span></div>
+    <ul>
+      <li>Purchase requests approved up to the CEO, purchase orders, inventory with a 3D location map, treasury, assets, vehicle fleet, HR, versioned document management, IT tickets.</li>
+      <li>~150 API endpoints, permissions per menu and per action, multi-year accounting periods, barcode / QR labels, n8n webhooks.</li>
+    </ul>
+  </div>
+  <div class="proj">
+    <div class="row"><h3>SINAL ERP — Flutter Web front end</h3><span class="tags">Flutter Web · Riverpod · go_router · dio</span></div>
+    <ul>
+      <li>22 modules covered by automated tests; AI assistant (n8n + Gemini) whose answers are limited by the user's role.</li>
+    </ul>
+  </div>
+  <div class="proj">
+    <div class="row"><h3>SinalGo — Courier payment collection (Android)</h3><span class="tags">Flutter · PHP API · Honeywell SDK</span></div>
+    <ul>
+      <li>Scans the delivery note, checks it is unpaid, records the payment, the customer's signature and the GPS position; first built in WinDev Mobile, then fully rewritten in Flutter.</li>
+    </ul>
+  </div>
+  <ul class="also">
+    <li><b>Also:</b> Code128 label printing in raw TSPL through the Windows API (FFI); tender tracking, customer claims, HR, travel orders; Sinal Event, inventory counting, freight cost calculator, ZKTeco attendance.</li>
+  </ul>
+</section>
+
+<section class="page2">
+  <h2>Open source <small>— github.com/faysal12369</small></h2>
+  <div class="proj">
+    <div class="row"><h3>Déploiement — <a href="https://github.com/faysal12369/deploiement">github.com/faysal12369/deploiement</a></h3><span class="tags">Flutter Desktop · PHP · MySQL</span></div>
+    <ul>
+      <li>Deploys a PHP + MySQL site from Windows: sends only changed files, runs each migration once, simulates then backs up before every deployment, no SSH needed (FTP, SFTP, network share).</li>
+    </ul>
+  </div>
+  <div class="proj">
+    <div class="row"><h3>CV Maker —<a href="https://github.com/faysal12369/cv-maker"> github.com/faysal12369/cv-maker</a></h3><span class="tags">Flutter</span></div>
+    <ul>
+      <li>Resume builder: 12 templates, multilingual (including Arabic), PDF export.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Technical skills</h2>
+  <dl class="skills">
+    <dt>Backend</dt><dd>PHP 8, REST APIs, JWT, MySQL / MariaDB, SQL (relational modeling, triggers), HFSQL, ODBC</dd>
+    <dt>Mobile and desktop</dt><dd>Flutter / Dart (Android, Windows, Web), Riverpod, BLoC, Provider, go_router, dio; WinDev Mobile</dd>
+    <dt>Web front end</dt><dd>JavaScript, HTML5, CSS3, Bootstrap, Chart.js</dd>
+    <dt>Hardware and printing</dt><dd>Honeywell SDK, Xprinter printers (TSPL), Code128 / QR, ZKTeco time clocks</dd>
+    <dt>Automation and AI</dt><dd>n8n (webhooks, scheduling, Gmail / Outlook), Google Gemini agents, Tesseract OCR</dd>
+    <dt>Tools</dt><dd>Git / GitHub, Docker, XAMPP / Apache, WinDev and WebDev (maintenance)</dd>
+  </dl>
+</section>
+
+<div class="cols">
+  <div>
+    <section>
+      <h2>Education and certifications</h2>
+      <div class="edu"><span><b>Master's degree</b> in Audit and Accounting</span><span class="date">2021 – 2023</span></div>
+      <div class="edu"><span><b>Bachelor's degree</b> in Finance and Accounting</span><span class="date">2018 – 2021</span></div>
+      <div class="edu"><span>Coursera: Flutter and Dart (IBM); Intelligent Agents with DeepSeek &amp; n8n (Board Infinity)</span><span class="date">2026</span></div>
+    </section>
+  </div>
+  <div>
+    <section>
+      <h2>Finance and audit</h2>
+      <p class="dots">General accounting (SCF) <span class="sep">•</span> Financial statements <span class="sep">•</span> Audit and internal control <span class="sep">•</span> Financial analysis <span class="sep">•</span> Treasury and receivables</p>
+    </section>
+    <section>
+      <h2>Languages</h2>
+      <p class="dots">Arabic: native <span class="sep">•</span> French: fluent (DELF B2) <span class="sep">•</span> English: fluent</p>
+    </section>
+  </div>
+</div>
+
+</body>
+</html>

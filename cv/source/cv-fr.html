@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>CV — Fayçal Gheroufella</title>
+<link rel="stylesheet" href="cv.css">
+</head>
+<body>
+
+<header>
+  <h1>Fayçal Gheroufella</h1>
+  <p class="title">Développeur PHP / Flutter — ERP et applications métier · Double compétence finance</p>
+  <p class="contact">+213 542 99 59 81 <span class="sep">•</span> <a href="mailto:gheroufellafaycal@gmail.com">gheroufellafaycal@gmail.com</a> <span class="sep">•</span> Alger, Algérie</p>
+  <p class="contact">Portfolio :<a href="https://faysal12369.github.io/faysal/"> faysal12369.github.io/faysal</a> <span class="sep">•</span> <a href="https://github.com/faysal12369">github.com/faysal12369</a> <span class="sep">•</span> <a href="https://linkedin.com/in/faysal-gheroufella-4a7969355">linkedin.com/in/faysal-gheroufella-4a7969355</a></p>
+</header>
+
+<section>
+  <h2>Profil</h2>
+  <p>Développeur PHP / Flutter avec 2 ans et demi d'expérience et un <b>Master 2 en Audit et Comptabilité</b>. Je conçois des ERP et des applications métier de bout en bout : base de données, API, applications web, mobiles et desktop, intégration du matériel de terrain. Ma double compétence me permet de traduire les règles de gestion (marchés publics, stock, trésorerie, créances) en fonctionnalités fiables.</p>
+</section>
+
+<section>
+  <h2>Expérience professionnelle</h2>
+  <div class="job">
+    <div class="row"><h3>Développeur d'applications PHP / Flutter</h3><span class="date">Mai 2024 – aujourd'hui</span></div>
+    <p class="org"><b>SINAL — distribution de verres optiques, Algérie</b> <span>· Intitulé officiel : Technicien en maintenance et développement informatique</span></p>
+  </div>
+  <ul>
+    <li>Mise en production de <b>15+ applications métier</b> (web, Android, Windows), du recueil du besoin jusqu'au support.</li>
+    <li><b>Contributeur principal</b>, en équipe, des deux ERP web de l'entreprise : ERP DS (marchés publics, achats, logistique) et ERP DG (moyens généraux).</li>
+    <li>Migration des données des anciens logiciels WinDev / HFSQL vers les nouveaux ERP (import via ODBC).</li>
+    <li>Backend PHP / MySQL : API REST sécurisées par JWT, rôles et permissions, journal d'audit, exports PDF / Excel, notifications email.</li>
+    <li>Intégration de matériel : terminaux Honeywell (SDK de scan), imprimantes thermiques Xprinter (TSPL), pointeuses ZKTeco.</li>
+    <li>Automatisation avec n8n et Google Gemini : extraction des factures reçues par email, impression automatique des demandes de congé, alertes de l'ERP.</li>
+    <li>Maintenance des logiciels WinDev / HFSQL existants, support utilisateurs et parc informatique.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Projets clés chez SINAL <small>— code privé, démonstration possible en entretien</small></h2>
+  <div class="proj">
+    <div class="row"><h3>ERP DS — Marchés publics, achats et logistique</h3><span class="tags">PHP 8 · MariaDB · Docker · n8n · OCR Tesseract</span></div>
+    <ul>
+      <li>Tout le cycle d'un appel d'offres : soumission, lots, contrats, cautions et échéances, commandes, conteneurs, livraisons et paiements partiels.</li>
+      <li>145 tables, 18 rôles et ~165 permissions avec journal d'audit ; import Excel avec simulation ; OCR des contrats hors ligne ; alertes planifiées.</li>
+    </ul>
+  </div>
+  <div class="proj">
+    <div class="row"><h3>ERP DG — Moyens généraux</h3><span class="tags">PHP · MySQL · n8n · ODBC</span></div>
+    <ul>
+      <li>Validation des demandes d'achat jusqu'au PDG, bons de commande, stock avec carte 3D, trésorerie, patrimoine, parc auto, RH, GED versionnée, tickets IT.</li>
+      <li>~150 points d'API, droits par menu et par action, gestion multi-exercices, étiquettes code-barres / QR, webhooks n8n.</li>
+    </ul>
+  </div>
+  <div class="proj">
+    <div class="row"><h3>SINAL ERP — Interface Flutter Web</h3><span class="tags">Flutter Web · Riverpod · go_router · dio</span></div>
+    <ul>
+      <li>22 modules couverts par des tests automatisés ; assistant IA (n8n + Gemini) dont les réponses sont limitées selon le rôle de l'utilisateur.</li>
+    </ul>
+  </div>
+  <div class="proj">
+    <div class="row"><h3>SinalGo — Encaissement des coursiers (Android)</h3><span class="tags">Flutter · API PHP · SDK Honeywell</span></div>
+    <ul>
+      <li>Scan du bon de livraison, vérification du paiement, règlement, signature du client et position GPS ; WinDev Mobile, puis réécriture complète en Flutter.</li>
+    </ul>
+  </div>
+  <ul class="also">
+    <li><b>Aussi :</b> étiquetage Code128 en TSPL brut via l'API Windows (FFI) ; suivi des marchés, réclamations, RH, ordres de mission ; Sinal Event, inventaire, calculateur de fret, pointage ZKTeco.</li>
+  </ul>
+</section>
+
+<section class="page2">
+  <h2>Code ouvert <small>— github.com/faysal12369</small></h2>
+  <div class="proj">
+    <div class="row"><h3>Déploiement — <a href="https://github.com/faysal12369/deploiement">github.com/faysal12369/deploiement</a></h3><span class="tags">Flutter Desktop · PHP · MySQL</span></div>
+    <ul>
+      <li>Met à jour un site PHP + MySQL depuis Windows : seuls les fichiers modifiés partent, migrations appliquées une seule fois, simulation puis sauvegarde avant chaque déploiement, sans SSH (FTP, SFTP, partage réseau).</li>
+    </ul>
+  </div>
+  <div class="proj">
+    <div class="row"><h3>CV Maker —<a href="https://github.com/faysal12369/cv-maker"> github.com/faysal12369/cv-maker</a></h3><span class="tags">Flutter</span></div>
+    <ul>
+      <li>Création de CV : 12 modèles, multilingue (dont l'arabe), export PDF.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Compétences techniques</h2>
+  <dl class="skills">
+    <dt>Backend</dt><dd>PHP 8, API REST, JWT, MySQL / MariaDB, SQL (modélisation relationnelle, triggers), HFSQL, ODBC</dd>
+    <dt>Mobile et desktop</dt><dd>Flutter / Dart (Android, Windows, Web), Riverpod, BLoC, Provider, go_router, dio ; WinDev Mobile</dd>
+    <dt>Front web</dt><dd>JavaScript, HTML5, CSS3, Bootstrap, Chart.js</dd>
+    <dt>Matériel et impression</dt><dd>SDK Honeywell, imprimantes Xprinter (TSPL), Code128 / QR, pointeuses ZKTeco</dd>
+    <dt>Automatisation et IA</dt><dd>n8n (webhooks, planification, Gmail / Outlook), agents Google Gemini, OCR Tesseract</dd>
+    <dt>Outils</dt><dd>Git / GitHub, Docker, XAMPP / Apache, WinDev et WebDev (maintenance)</dd>
+  </dl>
+</section>
+
+<div class="cols">
+  <div>
+    <section>
+      <h2>Formation et certifications</h2>
+      <div class="edu"><span><b>Master 2</b> Audit et Comptabilité</span><span class="date">2021 – 2023</span></div>
+      <div class="edu"><span><b>Licence</b> Finance et Comptabilité</span><span class="date">2018 – 2021</span></div>
+      <div class="edu"><span>Coursera : Flutter and Dart (IBM) ; Intelligent Agents with DeepSeek &amp; n8n (Board Infinity)</span><span class="date">2026</span></div>
+    </section>
+  </div>
+  <div>
+    <section>
+      <h2>Finance et audit</h2>
+      <p class="dots">Comptabilité générale (SCF) <span class="sep">•</span> États financiers <span class="sep">•</span> Audit et contrôle interne <span class="sep">•</span> Analyse financière <span class="sep">•</span> Trésorerie et créances</p>
+    </section>
+    <section>
+      <h2>Langues</h2>
+      <p class="dots">Arabe : langue maternelle <span class="sep">•</span> Français : courant (DELF B2) <span class="sep">•</span> Anglais : courant</p>
+    </section>
+  </div>
+</div>
+
+</body>
+</html>

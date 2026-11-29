@@ -312,14 +312,6 @@ code { font-family: var(--mono); font-size: .85em; }
 .mod { font: 400 11.5px var(--mono); padding: 9px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg2); color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; animation: modOn 6.6s infinite; animation-delay: calc(var(--i) * .25s); }
 @keyframes modOn { 0%, 3% { background: var(--bg2); color: var(--muted); border-color: var(--line); } 6%, 60% { background: var(--accent); color: var(--on-accent); border-color: var(--accent); } 70%, 100% { background: var(--bg2); color: var(--text); border-color: var(--line); } }
 
-/* Visual: KPIs */
-.kpis { list-style: none; margin: 0; padding: 0; width: min(380px, 84%); }
-.kpis li { display: grid; grid-template-columns: 1fr; gap: 6px; padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
-.kpis i { display: block; height: 6px; border-radius: 3px; background: var(--accent); transform-origin: left; animation: grow 4.8s var(--ease) infinite; }
-.kpis li:nth-child(1) i { width: 82%; } .kpis li:nth-child(2) i { width: 64%; animation-delay: .15s; }
-.kpis li:nth-child(3) i { width: 91%; animation-delay: .3s; } .kpis li:nth-child(4) i { width: 47%; animation-delay: .45s; background: var(--red); }
-.kpis li:nth-child(5) i { width: 28%; animation-delay: .6s; background: var(--dim); } .kpis li:nth-child(6) i { width: 73%; animation-delay: .75s; }
-@keyframes grow { 0% { transform: scaleX(0); } 35%, 85% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
 
 /* ---------- Screenshots ---------- */
 .shots { padding: 14vh var(--gutter) 0; }
@@ -480,7 +472,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   .feed { transform: scale(.82); }
   .modules { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
   .mod { padding: 4px 7px; font-size: 10px; }
-  .kpis li { padding: 6px 0; font-size: 12.5px; }
   .pipeline { columns: 2; column-gap: 14px; }
   .pipeline li { padding: 4px 0; font-size: 12px; break-inside: avoid; }
   .approval li { padding: 6px 12px 6px 44px; margin-bottom: 6px; }
@@ -508,7 +499,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 @media (prefers-reduced-motion: reduce) {
   .curtain { display: none; }
   .char > span, .role, .badge { animation: none; transform: none; opacity: 1; }
-  .badge svg, .marquee-track, .ph-laser, .ph-steps li, .feed-label, .mod, .kpis i, .dot, .pipeline li, .pipeline li::before, .approval li, .approval li::before { animation: none; }
+  .badge svg, .marquee-track, .ph-laser, .ph-steps li, .feed-label, .mod, .dot, .pipeline li, .pipeline li::before, .approval li, .approval li::before { animation: none; }
   .feed-label { clip-path: none; }
   .w { color: var(--text); }
   .rise { opacity: 1; transform: none; }
