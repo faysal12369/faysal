@@ -7,6 +7,7 @@ html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 body { font-family: "Segoe UI", system-ui, sans-serif; font-size: 10pt; line-height: 1.36; color: #1d1d1f; }
 a { color: inherit; text-decoration: none; }
 b { font-weight: 600; }
+.nb { white-space: nowrap; }
 
 /* Header */
 h1 { font-size: 22pt; font-weight: 600; line-height: 1.1; color: #1f3a5f; }
@@ -26,3 +27,7 @@ h3 { margin-top: 5pt; font-size: 10.5pt; font-weight: 600; break-after: avoid; }
 ul { margin: 1.5pt 0 0 13pt; }
 li { margin-top: 1pt; break-inside: avoid; }
 .other { margin-top: 5pt; }
+
+/* Page 1 is the screening page; page 2 holds the projects, never split */
+.page2 { break-before: page; margin-top: 0; }
+.proj { break-inside: avoid; }
